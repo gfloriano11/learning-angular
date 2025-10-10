@@ -9,7 +9,8 @@ import { Component } from '@angular/core';
 export class Home {
   myBoolean = true;
   name = 'Gustavo';
-  idButton = 'myButtonId'
+  idButton = 'myButtonId';
+  numbers = [1, 2, 3, 4, 5];
 
   updateBoolean(value: boolean){
     this.myBoolean = value;

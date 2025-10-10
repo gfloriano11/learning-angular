@@ -7,3 +7,9 @@
 @if (myBoolean) {
     <h1>Hi, title!</h1>
 }
+
+<div style="display: flex; gap: 8px;">
+    @for(num of numbers; track num){
+        <h1>{{ num }}</h1>
+    }
+</div>
