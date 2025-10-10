@@ -12,7 +12,7 @@ export class App {
   protected readonly title = signal('learning-angular');
   name!: string;
 
-  getName(value: string){
-    this.name = value 
+  getName(event: string){
+    console.log(event)
   }
 }

@@ -7,6 +7,6 @@ export class SubmitForm {
   constructor(){}
 
   sendInfoToBackend(info: string){
-    console.log("Saving...");
+    console.log(info);
   }
 }
