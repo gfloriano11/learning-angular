@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { SubmitForm } from '../../services/submit-form';
 
 @Component({
   selector: 'app-home',
@@ -7,6 +8,8 @@ import { Component } from '@angular/core';
   styleUrl: './home.css'
 })
 export class Home {
+
+  private submitForm = inject(SubmitForm);
   myBoolean = true;
   name = 'Gustavo';
   idButton = 'myButtonId';
