@@ -2,4 +2,8 @@
 <h2>{{ name }}</h2>
 
 <!-- <button id="test"></button> -->
-<button [attr.aria-label]="idButton" (click)="submit()">clique aqui!</button>
+<button [attr.aria-label]="idButton" (click)="updateBoolean(!myBoolean)">click here!</button>
+
+@if (myBoolean) {
+    <h1>Hi, title!</h1>
+}
