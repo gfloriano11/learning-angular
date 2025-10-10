@@ -14,4 +14,8 @@ export class Home {
   updateBoolean(value: boolean){
     this.myBoolean = value;
   }
+
+  submit(){
+    console.log("Hello, World from my button!");
+  }
 }
