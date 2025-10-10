@@ -1,4 +1,4 @@
-import { Component, inject, Input } from '@angular/core';
+import { Component, EventEmitter, inject, Input, Output } from '@angular/core';
 import { SubmitForm } from '../../services/submit-form';
 
 @Component({
@@ -17,11 +17,14 @@ export class Home {
 
   @Input("buttonTitle") buttonProp!: string;
 
+  @Output() sendValueName = new EventEmitter<string>();
+
   updateBoolean(value: boolean){
     this.myBoolean = value;
   }
 
   submit(){
+    this.sendValueName.emit(this.name);
     this.submitForm.sendInfoToBackend("enviando informacao");
   }
 }

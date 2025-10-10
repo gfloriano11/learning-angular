@@ -10,4 +10,9 @@ import { Home } from './components/home/home';
 })
 export class App {
   protected readonly title = signal('learning-angular');
+  name!: string;
+
+  getName(value: string){
+    this.name = value 
+  }
 }

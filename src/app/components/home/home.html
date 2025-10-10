@@ -2,7 +2,7 @@
 <h2>{{ name }}</h2>
 
 <!-- <button id="test"></button> -->
-<button [attr.aria-label]="idButton" (click)="updateBoolean(!myBoolean)">{{ buttonProp }}</button>
+<button [attr.aria-label]="idButton" (click)="submit()">{{ buttonProp }}</button>
 
 @if (myBoolean) {
     <h1>Hi, title!</h1>
