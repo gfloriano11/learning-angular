@@ -7,5 +7,11 @@ import { Component } from '@angular/core';
   styleUrl: './home.css'
 })
 export class Home {
+  myBoolean = true;
+  name = 'Gustavo';
+  idButton = 'myButtonId'
 
+  updateBoolean(value: boolean){
+    this.myBoolean = value;
+  }
 }
